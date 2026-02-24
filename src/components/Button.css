@@ -1,0 +1,17 @@
+.button {
+  padding: 15px;
+  font-size: 1.2em;
+  background: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.button:hover {
+  background: #ddd;
+}
+
+.button:active {
+  background: #bbb;
+}
